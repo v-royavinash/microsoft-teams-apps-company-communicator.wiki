@@ -87,7 +87,7 @@ Register three Azure AD application in your tenant's directory: one for author b
 ## 2. Deploy to your Azure subscription
 1. Click on the **Deploy to Azure** button below.
    
-   [![Deploy to Azure](https://github.com/v-royavinash/microsoft-teams-apps-company-communicator/blob/royavinash/gcch-code-base-support/Wiki/images/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-company-communicator-app%2Fmain%2FDeployment%2Fazuredeploy.json)
+   [![Deploy to Azure](https://portal.azure.us/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fv-royavinash%2Fmicrosoft-teams-apps-company-communicator%2Froyavinash%2Fgcch-code-base-support%2FDeployment%2FGCCH%2Fazuredeploy.json)
 
 1. When prompted, log in to your Azure subscription.
 
@@ -156,7 +156,7 @@ Register three Azure AD application in your tenant's directory: one for author b
 
     > **Note:** The Bot Service will fail initially. Follow the steps below to resolve the issue.
 
-1. . Go to the Resource group while the deployment is stil in progress. Search for Bot Service created by ARM template. Name of Bot Service will be base resource name which was provided earlier.
+1. While the deployment is still in progress, go to the Resource group. Search for Bot Service created by ARM template. Name of Bot Service will be base resource name which was provided earlier.
 
 1. Click on Channels in Settings section of Bot Services and click on "Edit" button for Microsoft Teams Channel. Click on Delete Channel.
 
