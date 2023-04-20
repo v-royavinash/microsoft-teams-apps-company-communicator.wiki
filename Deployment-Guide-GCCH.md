@@ -87,7 +87,7 @@ Register three Azure AD application in your tenant's directory: one for author b
 ## 2. Deploy to your Azure subscription
 1. Click on the **Deploy to Azure** button below.
    
-   [![Deploy to Azure](images/deploybutton.png)](https://portal.azure.us/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fv-royavinash%2Fmicrosoft-teams-apps-company-communicator%2Froyavinash%2Fgcch-code-base-support%2FDeployment%2FGCCH%2Fazuredeploy.json)
+   [![Deploy to Azure](https://github.com/v-royavinash/microsoft-teams-apps-company-communicator/blob/royavinash/gcch-code-base-support/Wiki/images/deploybutton.png)](https://portal.azure.us/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fv-royavinash%2Fmicrosoft-teams-apps-company-communicator%2Froyavinash%2Fgcch-code-base-support%2FDeployment%2FGCCH%2Fazuredeploy.json)
 
 1. When prompted, log in to your Azure subscription.
 
