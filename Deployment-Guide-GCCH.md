@@ -39,7 +39,7 @@ To begin, you will need:
 
 Register three Azure AD application in your tenant's directory: one for author bot, one for user bot and another for graph app.
 
-1. Log in to the Azure Portal for your subscription, and go to the [App registrations](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps) blade.
+1. Log in to the Azure Portal for your subscription, and go to the [App registrations](https://portal.azure.us/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps) blade.
 
 1. Click **New registration** to create an Azure AD application.
     - **Name**: Name of your Teams App - if you are following the template for a default deployment, we recommend "Company Communicator User".
@@ -87,7 +87,7 @@ Register three Azure AD application in your tenant's directory: one for author b
 ## 2. Deploy to your Azure subscription
 1. Click on the **Deploy to Azure** button below.
    
-   [![Deploy to Azure](https://portal.azure.us/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fv-royavinash%2Fmicrosoft-teams-apps-company-communicator%2Froyavinash%2Fgcch-code-base-support%2FDeployment%2FGCCH%2Fazuredeploy.json)
+   [![Deploy to Azure](images/deploybutton.png)](https://portal.azure.us/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fv-royavinash%2Fmicrosoft-teams-apps-company-communicator%2Froyavinash%2Fgcch-code-base-support%2FDeployment%2FGCCH%2Fazuredeploy.json)
 
 1. When prompted, log in to your Azure subscription.
 
